@@ -44,6 +44,7 @@ export const zhNavbar = navbar([
       "strawberry",
     ],
   },
+  { text: "交易", icon: "/assets/icon/trading.svg", link: "/trading/" },
   { text: "Anime Nav", icon: "discover", link: "/anime/" },
   {
     text: "V2 文档",
