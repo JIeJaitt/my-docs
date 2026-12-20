@@ -490,11 +490,19 @@ tag:
 
 ---
 
-## 参考资料：原帖「补充解析」完整截图存档
+## 参考资料：原帖正文与「补充解析」完整截图存档
 
-以下为原帖（共 6 页）补充解析区的原始页面截图存档，供对照查阅：
+以下为原帖正文及「补充解析」（共 6 页）的原始页面截图存档，供对照查阅：
 
-### 第 1 页（11-13 ~ 11-10）
+### 原帖正文截图
+
+![原帖正文（1）](/assets/images/trading/pattern/closed-loop-emotion-trading-system/main-s1.png)
+![原帖正文（2）](/assets/images/trading/pattern/closed-loop-emotion-trading-system/main-s2.png)
+![原帖正文（3）](/assets/images/trading/pattern/closed-loop-emotion-trading-system/main-s3.png)
+![原帖正文（4）](/assets/images/trading/pattern/closed-loop-emotion-trading-system/main-s4.png)
+![原帖正文（5）](/assets/images/trading/pattern/closed-loop-emotion-trading-system/main-s5.png)
+
+### 补充解析 第 1 页（11-13 ~ 11-10）
 
 ![补充解析第 1 页（1）](/assets/images/trading/pattern/closed-loop-emotion-trading-system/p1-s1.png)
 ![补充解析第 1 页（2）](/assets/images/trading/pattern/closed-loop-emotion-trading-system/p1-s2.png)
