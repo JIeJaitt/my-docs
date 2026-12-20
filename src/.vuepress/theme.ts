@@ -151,6 +151,11 @@ export default hopeTheme(
     },
 
     plugins: {
+      // 临时方案：关闭滚动高亮，绕过 active-header-links 改 hash 导致的页面回跳
+      // （vuepress-theme-hope 仍注入 router.options.scrollBehavior，见 issue #5601）
+      // 等上游发布官方修复后应删除此项，详见根目录 TODO.md
+      activeHeaderLinks: false,
+
       blog: {
         type: [
           {
